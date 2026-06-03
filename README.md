@@ -36,17 +36,17 @@ TimeXer/
 ├── README.md
 ├── requirements.txt
 ├── run.py
-├── DALEC/ # DALEC相关代码
-├── data_provider/ # 数据加载与处理模块
-├── dataset/ # 数据集文件夹
-├── exp/ # 实验相关代码
-├── layers/ # 模型层定义
-├── models/ # 模型实现
-├── scripts/ # 实验脚本
+├── DALEC/ 
+├── data_provider/ 
+├── dataset/ 
+├── exp/ 
+├── layers/ 
+├── models/ 
+├── scripts/ 
 │ └── dalecpinn/
-│ ├── baseline.sh # Baseline实验脚本
-│ ├── NeuroDALEC.sh # NeuroDALEC实验脚本
-├── utils/ # 工具函数
+│ ├── baseline.sh 
+│ ├── NeuroDALEC.sh 
+├── utils/ 
 
 ---
 
